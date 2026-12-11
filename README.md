@@ -5,7 +5,7 @@ I am Zheng Cai, nickname zigzagcai, an AI Infra engineer, working on (M)LLM pre/
 I love the general idea of open-source, learn from the open-source community and try my best to contribute back.
 
 Selected code/knowledge I have ever shared:
-1. Developed sequence parallelism for DSA(DeepSeek Sparse Attention)-like models in vLLM (https://github.com/vllm-project/vllm/pull/54951), delivering significant throughput gain(+32.6%~67.2% measured) under 128k~1M long sequences in various models(GLM-5.3-Flash/DeepSeek-V4-Flash/...) and hardwares(has also been ported to ROCm and Ascend by other contributors).
+1. Developed sequence parallelism for DSA(DeepSeek Sparse Attention)-like models in vLLM (https://github.com/vllm-project/vllm/pull/54951), delivering significant throughput gain(+32.6%\~67.2% measured) under 128k\~1M long sequences in various models(GLM-5.3-Flash/DeepSeek-V4-Flash/...) and hardwares(has also been ported to ROCm and Ascend by other contributors).
 2. Developed CUDA kernel for variable length Mamba training and delivered 2~4x end-to-end training speedup. https://github.com/state-spaces/mamba/pull/244
 3. Figure out and fix deadlock for Colossal.AI training framework under very large scale (>2k gpus) training scenarios. https://github.com/hpcaitech/ColossalAI/pull/5625
 4. Implement FSDP+EP+Ulysses_SP for 671B full-size DeepSeek V3 model. https://github.com/zigzagcai/DeepSeekV3
